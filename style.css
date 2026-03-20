@@ -1,0 +1,44 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.hero {
+  background: lightgray;
+  text-align: center;
+  padding: 50px;
+}
+
+.posts {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  width: 25%;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  background: #333;
+  color: white;
+  padding: 10px;
+}
